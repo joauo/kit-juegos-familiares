@@ -22,6 +22,8 @@
 .wheel-stage .sub{margin-inline:auto}
 .wheel{background:conic-gradient(#0b8f58 0 16.66%,#f7e5a5 16.66% 33.33%,#d92732 33.33% 50%,#fff2cf 50% 66.66%,#0b8f58 66.66% 83.33%,#d92732 83.33% 100%);border-color:#fff7df;box-shadow:0 0 0 3px #c79a3b,0 10px 20px #6b1b2b44}
 .wheel.is-spinning{transform:rotate(1560deg)}
+.wheel span{width:86px;font-size:.84rem;line-height:1.08;transform:translate(-50%,-50%) rotate(var(--r)) translateY(-92px) rotate(calc(var(--r) * -1))}
+.wheel.is-spinning{transform:rotate(1650deg)}
 .confetti-burst{position:absolute;inset:0;pointer-events:none;overflow:hidden}
 .confetti-piece{position:absolute;top:-12px;width:9px;height:16px;background:#d92732;animation:confetti-drop 2.8s linear forwards}
 .confetti-piece:nth-child(3n){background:#0b8f58}.confetti-piece:nth-child(4n){background:#f2c14e}.confetti-piece:nth-child(5n){background:#fff}
