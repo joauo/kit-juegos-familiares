@@ -4,7 +4,7 @@ const media = {
   es: {
     hero: './media/hero-kit-juegos-familiares-es-final.png?v=1',
     gincana: './media/bonus-busqueda-tesoro-familiar-es.jpg',
-    historias: './media/bonus-tarjetas-historias-familiares-es.jpg?v=3',
+    historias: './media/bonus-tarjetas-historias-familiares-es-final.jpg',
     amigoSecreto: './media/bonus-amigo-invisible-pistas-es.jpg',
     capsula: './media/bonus-capsula-tiempo-ano-nuevo-es.jpg',
     extras: './media/bonus-juegos-fiesta-sin-imprimir-es.jpg',
