@@ -1,16 +1,16 @@
 // Set localized file paths here when the artwork is ready.
 const media = {
-  en: { hero: './media/hero-family-holiday-games-kit.png' },
+  en: { hero: './media/hero-family-holiday-games-kit.jpg' },
   es: {
-    hero: './media/hero-kit-juegos-familiares-es.png',
-    gincana: './media/bonus-busqueda-tesoro-familiar-es.png',
-    historias: './media/bonus-tarjetas-historias-familiares-es.png',
-    amigoSecreto: './media/bonus-amigo-invisible-pistas-es.png',
-    capsula: './media/bonus-capsula-tiempo-ano-nuevo-es.png',
-    extras: './media/bonus-juegos-fiesta-sin-imprimir-es.png',
-    garantia: './media/garantia-7-dias-es.png',
-    planoBasico: './media/plano-basico-es.png',
-    planoCompleto: './media/plano-completo-es.png'
+    hero: './media/hero-kit-juegos-familiares-es.jpg',
+    gincana: './media/bonus-busqueda-tesoro-familiar-es.jpg',
+    historias: './media/bonus-tarjetas-historias-familiares-es.jpg',
+    amigoSecreto: './media/bonus-amigo-invisible-pistas-es.jpg',
+    capsula: './media/bonus-capsula-tiempo-ano-nuevo-es.jpg',
+    extras: './media/bonus-juegos-fiesta-sin-imprimir-es.jpg',
+    garantia: './media/garantia-7-dias-es.jpg',
+    planoBasico: './media/plano-basico-es.jpg',
+    planoCompleto: './media/plano-completo-es.jpg'
   }
 };
 const language = document.documentElement.lang;
@@ -171,4 +171,6 @@ document.querySelectorAll('[data-language]').forEach(link => {
   link.href = url.href;
 });
 document.querySelectorAll('[data-language][lang="en"]').forEach(link => link.remove());
+
+
 
