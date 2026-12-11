@@ -101,6 +101,7 @@ if (language === 'es') {
 }
 
 document.querySelectorAll('[data-media]').forEach(slot => {
+  if (slot.querySelector('img')) return;
   const source = sources[slot.dataset.media];
   if (!source) return;
   const image = document.createElement('img');
