@@ -2,7 +2,7 @@
 const media = {
   en: { hero: './media/hero-family-holiday-games-kit.jpg' },
   es: {
-    hero: './media/hero-kit-juegos-familiares-es.jpg',
+    hero: './media/hero-kit-juegos-familiares-es-transparent.png',
     gincana: './media/bonus-busqueda-tesoro-familiar-es.jpg',
     historias: './media/bonus-tarjetas-historias-familiares-es.jpg',
     amigoSecreto: './media/bonus-amigo-invisible-pistas-es.jpg',
@@ -181,6 +181,5 @@ document.querySelectorAll('[data-language]').forEach(link => {
   link.href = url.href;
 });
 document.querySelectorAll('[data-language][lang="en"]').forEach(link => link.remove());
-
 
 
