@@ -15,9 +15,17 @@ const media = {
 };
 const language = document.documentElement.lang;
 const sources = media[language];
+const addAssetFallback = image => {
+  image.addEventListener('error', () => {
+    if (!image.src.endsWith('.jpg')) return;
+    image.onerror = null;
+    image.src = image.src.replace(/\.jpg$/, '.png');
+  }, { once: true });
+};
 
 // Prioritize every local visual so the sales page never reveals empty image slots first.
 document.querySelectorAll('img').forEach(image => {
+  addAssetFallback(image);
   image.loading = 'eager';
   image.fetchPriority = 'high';
 });
@@ -26,6 +34,7 @@ if (sources.hero) {
   const hero = document.querySelector('#hero-video');
   if (hero) {
     const image = document.createElement('img');
+    addAssetFallback(image);
     image.src = sources.hero;
     image.alt = language === 'es' ? 'Kit digital de juegos familiares para Navidad y Año Nuevo' : 'Family Holiday Games Kit with Christmas and New Year\'s Eve editions';
     image.loading = 'eager';
@@ -95,6 +104,7 @@ document.querySelectorAll('[data-media]').forEach(slot => {
   const source = sources[slot.dataset.media];
   if (!source) return;
   const image = document.createElement('img');
+  addAssetFallback(image);
   image.src = source;
   image.alt = slot.dataset.alt || '';
   image.loading = 'eager';
