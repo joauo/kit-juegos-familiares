@@ -2,9 +2,9 @@
 const media = {
   en: { hero: './media/hero-family-holiday-games-kit.jpg' },
   es: {
-    hero: './media/hero-kit-juegos-familiares-es-transparent.png',
+    hero: './media/hero-kit-juegos-familiares-es-transparent.png?v=3',
     gincana: './media/bonus-busqueda-tesoro-familiar-es.jpg',
-    historias: './media/bonus-tarjetas-historias-familiares-es.jpg',
+    historias: './media/bonus-tarjetas-historias-familiares-es.jpg?v=3',
     amigoSecreto: './media/bonus-amigo-invisible-pistas-es.jpg',
     capsula: './media/bonus-capsula-tiempo-ano-nuevo-es.jpg',
     extras: './media/bonus-juegos-fiesta-sin-imprimir-es.jpg',
