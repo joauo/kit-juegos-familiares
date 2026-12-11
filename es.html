@@ -18,6 +18,16 @@
 .wheel-stage{text-align:center}.wheel-stage h2{font-size:2.25rem;margin-top:.65rem}.wheel-spin-button{width:100%;background:linear-gradient(135deg,#f59e0b,#ef4444);border-radius:999px}.wheel-result{position:relative;overflow:hidden;background:#fff9ec;border:1px solid #edafb8}.wheel-result h2{font-size:2.5rem;color:var(--plum);margin:.25rem 0}.result-timer{background:#d91f26;color:white;margin:-.9rem -1rem 1rem;padding:.6rem;font-weight:750}.result-badge{display:inline-block;background:#f4cbbc;color:var(--plum);border-radius:999px;padding:.45rem .8rem;margin:.75rem 0;font-weight:750}.wheel-result ul{text-align:left;margin:.4rem auto 1rem;max-width:330px}.confetti{color:#d98138;font-size:1.7rem;animation:confetti-fall 1s ease-in-out infinite alternate}@keyframes confetti-fall{from{transform:translateY(-3px) rotate(-2deg)}to{transform:translateY(5px) rotate(2deg)}}
 </style>
 <style>
+.wheel-stage,.wheel-stage h2,.wheel-stage .sub,.wheel-stage .label{text-align:center}
+.wheel-stage .sub{margin-inline:auto}
+.wheel{background:conic-gradient(#0b8f58 0 16.66%,#f7e5a5 16.66% 33.33%,#d92732 33.33% 50%,#fff2cf 50% 66.66%,#0b8f58 66.66% 83.33%,#d92732 83.33% 100%);border-color:#fff7df;box-shadow:0 0 0 3px #c79a3b,0 10px 20px #6b1b2b44}
+.wheel.is-spinning{transform:rotate(1560deg)}
+.confetti-burst{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.confetti-piece{position:absolute;top:-12px;width:9px;height:16px;background:#d92732;animation:confetti-drop 2.8s linear forwards}
+.confetti-piece:nth-child(3n){background:#0b8f58}.confetti-piece:nth-child(4n){background:#f2c14e}.confetti-piece:nth-child(5n){background:#fff}
+@keyframes confetti-drop{to{transform:translate3d(var(--x),430px,0) rotate(720deg);opacity:0}}
+</style>
+<style>
 .wheel span:nth-child(1){--r:30deg}.wheel span:nth-child(2){--r:90deg}.wheel span:nth-child(3){--r:150deg}.wheel span:nth-child(4){--r:210deg}.wheel span:nth-child(5){--r:270deg}.wheel span:nth-child(6){--r:330deg}
 </style>
 <style>

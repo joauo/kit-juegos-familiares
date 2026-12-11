@@ -162,6 +162,17 @@ const spinOffer = () => {
     wheelStage.hidden = true;
     wheelResult.hidden = false;
     wheelSpecial.disabled = false;
+    const burst = document.createElement('div');
+    burst.className = 'confetti-burst';
+    for (let i = 0; i < 42; i += 1) {
+      const piece = document.createElement('span');
+      piece.className = 'confetti-piece';
+      piece.style.left = `${Math.random() * 100}%`;
+      piece.style.setProperty('--x', `${(Math.random() - .5) * 260}px`);
+      piece.style.animationDelay = `${Math.random() * .45}s`;
+      burst.append(piece);
+    }
+    wheelResult.append(burst);
   }, 3000);
 };
 spinWheel.addEventListener('click', spinOffer);
