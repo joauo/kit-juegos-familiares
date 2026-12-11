@@ -2,7 +2,7 @@
 const media = {
   en: { hero: './media/hero-family-holiday-games-kit.jpg' },
   es: {
-    hero: './media/hero-kit-juegos-familiares-es-transparent.png?v=3',
+    hero: './media/hero-kit-juegos-familiares-es-final.png?v=1',
     gincana: './media/bonus-busqueda-tesoro-familiar-es.jpg',
     historias: './media/bonus-tarjetas-historias-familiares-es.jpg?v=3',
     amigoSecreto: './media/bonus-amigo-invisible-pistas-es.jpg',
