@@ -48,9 +48,9 @@ if (sources.hero) {
 // Prices are defined in USD and displayed in the visitor's local currency.
 const basePrices = { basic: 10, complete: 21.90, special: 15.90 };
 const checkoutUrls = {
-  basic: 'https://pay.hotmart.com/L108897809V?off=93yyik1p&checkoutMode=10',
-  special: 'https://pay.hotmart.com/L108897809V?off=vy6iz60k&checkoutMode=10',
-  complete: 'https://pay.hotmart.com/L108897809V?off=40ogqvwm&checkoutMode=10'
+  basic: 'https://pay.hotmart.com/L108897809V?off=93yyik1p&checkoutMode=10&_gl=1*1ekvef9*_gcl_au*MTAxOTQxNDAzOS4xNzk2OTIxMDI4*FPAU*MTAxOTQxNDAzOS4xNzk2OTIxMDI4*_ga*MTMzNDQ1ODI0OS4xNzk2OTIxMDI0*_ga_GQH2V1F11Q*czE3OTcwMjQ4ODUkbzgkZzEkdDE3OTcwMjQ2OTkkajIwJGwwJGg2OTg5OTM5NzE.&bid=1797025472750',
+  special: 'https://pay.hotmart.com/L108897809V?off=vy6iz60k&checkoutMode=10&_gl=1*tnph31*_gcl_au*MTAxOTQxNDAzOS4xNzk2OTIxMDI4*FPAU*MTAxOTQxNDAzOS4xNzk2OTIxMDI4*_ga*MTMzNDQ1ODI0OS4xNzk2OTIxMDI0*_ga_GQH2V1F11Q*czE3OTcwMjQ4ODUkbzgkZzEkdDE3OTcwMjQ3NDQkajE1JGwwJGg2OTg5OTM5NzE.&bid=1797025480230',
+  complete: 'https://pay.hotmart.com/L108897809V?off=40ogqvwm&checkoutMode=10&_gl=1*ua24qy*_gcl_au*MTAxOTQxNDAzOS4xNzk2OTIxMDI4*FPAU*MTAxOTQxNDAzOS4xNzk2OTIxMDI4*_ga*MTMzNDQ1ODI0OS4xNzk2OTIxMDI0*_ga_GQH2V1F11Q*czE3OTcwMjQ4ODUkbzgkZzEkdDE3OTcwMjU0ODAkajkkbDAkaDY5ODk5Mzk3MQ..&bid=1797025488391'
 };
 const fallbackCurrencies = {
   USD: ['US', 'CA', 'AU', 'NZ', 'MX', 'AR', 'BO', 'CL', 'CO', 'CR', 'DO', 'EC', 'GT', 'HN', 'NI', 'PA', 'PE', 'PR', 'PY', 'SV', 'UY', 'VE'],
@@ -144,6 +144,7 @@ document.querySelector('#basic').addEventListener('click', () => {
   modalStatus.textContent = '';
   clearTimeout(wheelTimer);
   offerWheel.classList.remove('is-spinning');
+  offerWheel.classList.remove('is-finished');
   wheelStage.hidden = false;
   wheelResult.hidden = true;
   wheelSpecial.disabled = true;
@@ -159,16 +160,19 @@ const spinOffer = () => {
   void offerWheel.offsetWidth;
   offerWheel.classList.add('is-spinning');
   wheelTimer = setTimeout(() => {
+    offerWheel.classList.add('is-finished');
     wheelStage.hidden = true;
     wheelResult.hidden = false;
     wheelSpecial.disabled = false;
     const burst = document.createElement('div');
     burst.className = 'confetti-burst';
-    for (let i = 0; i < 42; i += 1) {
+    for (let i = 0; i < 290; i += 1) {
       const piece = document.createElement('span');
       piece.className = 'confetti-piece';
-      piece.style.left = `${Math.random() * 100}%`;
-      piece.style.setProperty('--x', `${(Math.random() - .5) * 260}px`);
+      piece.style.left = '50%';
+      piece.style.top = '50%';
+      piece.style.setProperty('--x', `${(Math.random() - .5) * 620}px`);
+      piece.style.setProperty('--y', `${(Math.random() - .5) * 520}px`);
       piece.style.animationDelay = `${Math.random() * .45}s`;
       burst.append(piece);
     }
@@ -193,5 +197,6 @@ document.querySelectorAll('[data-language]').forEach(link => {
   link.href = url.href;
 });
 document.querySelectorAll('[data-language][lang="en"]').forEach(link => link.remove());
+
 
 
