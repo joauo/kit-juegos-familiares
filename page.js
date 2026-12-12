@@ -169,11 +169,13 @@ const spinOffer = () => {
     for (let i = 0; i < 290; i += 1) {
       const piece = document.createElement('span');
       piece.className = 'confetti-piece';
-      piece.style.left = '50%';
-      piece.style.top = '50%';
-      piece.style.setProperty('--x', `${(Math.random() - .5) * 620}px`);
-      piece.style.setProperty('--y', `${(Math.random() - .5) * 520}px`);
-      piece.style.animationDelay = `${Math.random() * .45}s`;
+      const angle = Math.random() * Math.PI * 2;
+      const distance = 110 + Math.random() * 560;
+      piece.style.setProperty('--x', `${Math.cos(angle) * distance}px`);
+      piece.style.setProperty('--y', `${Math.sin(angle) * distance}px`);
+      piece.style.setProperty('--spin', `${360 + Math.random() * 1080}deg`);
+      piece.style.setProperty('--size', `${6 + Math.random() * 8}px`);
+      piece.style.animationDelay = `${Math.random() * .18}s`;
       burst.append(piece);
     }
     wheelResult.append(burst);
